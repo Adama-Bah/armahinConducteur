@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">10161249859</string>
+    <string name="google_api_key" translatable="false">AIzaSyD-B9KxkbxOHRgeQFetp6E0Ov68LwP5WtY</string>
+    <string name="google_app_id" translatable="false">1:10161249859:android:ffb8583034000eb876fef6</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD-B9KxkbxOHRgeQFetp6E0Ov68LwP5WtY</string>
+    <string name="google_storage_bucket" translatable="false">asynconf-e4301.firebasestorage.app</string>
+    <string name="project_id" translatable="false">asynconf-e4301</string>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>

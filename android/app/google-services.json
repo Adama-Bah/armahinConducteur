@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722633792821",
+    "project_id": "armahinproject",
+    "storage_bucket": "armahinproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722633792821:android:125f1501c006ea5229807c",
+        "android_client_info": {
+          "package_name": "com.armahin.conducteur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeInlTs3s7pJtZ7OcTymQlOHdUSkVkovE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
